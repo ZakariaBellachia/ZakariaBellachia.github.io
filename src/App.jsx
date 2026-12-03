@@ -384,7 +384,7 @@ function App() {
               description="An email spam classifier API built on the Enron dataset achieving 96% classification accuracy."
               skills={["scikit-learn", "NLTK", "FastAPI", "Streamlit", "Docker", "Docker-Compose", "Git"]}
               github="https://github.com/ZakariaBellachia/enron-email-spam-detection-fastapi-project"
-              demo="https://enron-spam-frontend-1-0-0.onrender.com"
+              demo="https://enron-email-spam-detection-fastapi.vercel.app/"
             />
 
             <Projects
@@ -394,7 +394,7 @@ function App() {
               description="A computer vision fruit and vegetables classifier trained with transfer learning to 97% accuracy."
               skills={["TensorFlow", "Transfer Learning", "FastAPI", "Streamlit", "Docker", "Docker-Compose", "Git"]}
               github="https://github.com/ZakariaBellachia/fruit-and-vegetables-detector-api"
-              demo="https://fruit-frontend-1-0.onrender.com"
+              demo="https://fruit-and-vegetables-detector-api-2.vercel.app/"
             />
 
             <Projects
@@ -404,7 +404,7 @@ function App() {
               description="An autonomous AI agent that schedules tasks and plans routines directly from natural language input."
               skills={["OpenAI API", "FastAPI", "React.js", "Tailwind CSS", "Git"]}
               github="https://github.com/ZakariaBellachia/nextstep-ai"
-              demo="https://nextstep-ai-1-qxtz.onrender.com/"
+              demo="https://nextstep-ai-1.vercel.app/"
             />
           </div>
         </section>
